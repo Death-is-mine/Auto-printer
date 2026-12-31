@@ -1,0 +1,6 @@
+inbox/
+done/
+failed/
+auto-printer.log
+__pycache__/
+config.json

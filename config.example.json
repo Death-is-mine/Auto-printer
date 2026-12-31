@@ -1,0 +1,10 @@
+{
+  "watch_dir": "inbox",
+  "done_dir": "done",
+  "failed_dir": "failed",
+  "extensions": [".pdf", ".png", ".jpg", ".jpeg", ".txt"],
+  "poll_seconds": 2,
+  "backend": "auto",
+  "printer": "",
+  "command": []
+}
